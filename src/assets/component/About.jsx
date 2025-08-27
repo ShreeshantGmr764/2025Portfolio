@@ -1,4 +1,4 @@
-import React from "react";
+import React from "react"; 
 import { motion } from "framer-motion";
 import { FaCode, FaGraduationCap, FaQuoteLeft } from "react-icons/fa";
 
@@ -43,7 +43,7 @@ const About = () => (
             whileInView={{ opacity: 1, x: 0 }}
             transition={{ delay: 0.3 }}
           >
-            My technical journey includes working with <span className="text-indigo-600">C, C++, and JavaScript</span>, with a focus on web development using <span className="text-indigo-600">React and Tailwind CSS</span>. I'm particularly interested in Data Structures, Algorithms, and Machine Learning.
+            My technical journey revolves around <span className="text-indigo-600">JavaScript, React, Redux, Git, and Tailwind CSS</span>. I'm particularly interested in Data Structures, Algorithms, and Machine Learning.
           </motion.p>
 
           <motion.p
@@ -80,4 +80,3 @@ const About = () => (
 );
 
 export default About;
-
